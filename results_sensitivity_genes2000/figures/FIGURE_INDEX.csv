@@ -1,0 +1,15 @@
+file,title
+fig_f1_weighted_RF.png,Nested-CV outer-test f1 weighted -- RF
+fig_f1_weighted_XGB.png,Nested-CV outer-test f1 weighted -- XGB
+fig_f1_weighted_SVM.png,Nested-CV outer-test f1 weighted -- SVM
+fig_curve_Parkinson_SC_RF_f1_weighted.png,Parkinson_SC -- RF: outer-test f1 weighted vs k (descriptive)
+fig_curve_Parkinson_SC_SVM_f1_weighted.png,Parkinson_SC -- SVM: outer-test f1 weighted vs k (descriptive)
+fig_curve_Parkinson_SC_XGB_f1_weighted.png,Parkinson_SC -- XGB: outer-test f1 weighted vs k (descriptive)
+fig_cd_f1_weighted.png,Average rank by f1 weighted over 3 dataset-classifier blocks (Friedman p = 0.334)
+fig_balanced_accuracy_RF.png,Nested-CV outer-test balanced accuracy -- RF
+fig_balanced_accuracy_XGB.png,Nested-CV outer-test balanced accuracy -- XGB
+fig_balanced_accuracy_SVM.png,Nested-CV outer-test balanced accuracy -- SVM
+fig_curve_Parkinson_SC_RF_balanced_accuracy.png,Parkinson_SC -- RF: outer-test balanced accuracy vs k (descriptive)
+fig_curve_Parkinson_SC_SVM_balanced_accuracy.png,Parkinson_SC -- SVM: outer-test balanced accuracy vs k (descriptive)
+fig_curve_Parkinson_SC_XGB_balanced_accuracy.png,Parkinson_SC -- XGB: outer-test balanced accuracy vs k (descriptive)
+fig_cd_balanced_accuracy.png,Average rank by balanced accuracy over 3 dataset-classifier blocks (Friedman p = 0.145)

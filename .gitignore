@@ -1,0 +1,11 @@
+# Datasets are not redistributed here; see data/README.md
+data/*
+!data/README.md
+!data/CHECKSUMS.md5
+# Run caches and generated outputs
+**/blocks/
+*.log
+paper_assets/
+results_revision_quick/
+__pycache__/
+.ipynb_checkpoints/
